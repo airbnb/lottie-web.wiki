@@ -8,6 +8,7 @@ Go to each specific wiki page for more details.
 | solids | yes | yes | yes |
 | images | yes | yes | yes |
 | shapes | yes | yes | yes |
+| time remap | yes | yes | yes |
 | trim paths | yes | yes | yes |
 | dashes | yes | yes | yes |
 | shapes | yes | yes | yes |
