@@ -1,7 +1,10 @@
-These are the features supported for each renderer:  
+This table is for the next release coming soon!
+These are the features supported for each renderer.
+Go to each specific wiki page for more details. 
 
 | Feature | svg | canvas | html |
 | ------------- |:-------------:|:-------------:|:-----:|
+| precomps | yes | yes | yes |
 | solids | yes | yes | yes |
 | images | yes | yes | yes |
 | shapes | yes | yes | yes |
