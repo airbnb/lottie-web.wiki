@@ -1,4 +1,4 @@
-This table is for the next release coming soon!
+This table is for the next release coming soon!  
 These are the features supported for each renderer.
 Go to each specific wiki page for more details. 
 
