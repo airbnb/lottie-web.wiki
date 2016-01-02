@@ -8,10 +8,9 @@ Go to each specific wiki page for more details.
 | solids | yes | yes | yes |
 | images | yes | yes | yes |
 | shapes | yes | yes | yes |
-| time remap | yes | yes | yes |
 | trim paths | yes | yes | yes |
 | dashes | yes | yes | yes |
-| shapes | yes | yes | yes |
+| time remapping | yes | yes | yes |
 | additive masks | yes | yes | yes |
 | other masks | partial | partial | partial |
 | expanded masks | yes | no | no |
