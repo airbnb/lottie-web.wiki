@@ -7,7 +7,7 @@ It will export only the characters used on the animation only once per font, wei
 
 # Text data  
 If you uncheck the glyphs option, only text strings will be exported.  
-After rendering, the AE plugin will request some font info to load the font on the browser.
+After rendering, the AE plugin will request some font info to load the font on the browser.  
 You need to provide at least the font-family name or a class to include in the DOM element.  
 The plugin supports loading fonts from Google Fonts, Adobe Typekit or a custom path.  
 If you don't provide a font path, you can load them yourself later.  
