@@ -17,6 +17,6 @@ Probably some will in the near future.
 You can set your own function inside the code.  
 
 ###Use javascript
-If you set the string 'use javascript' as the first line of your expression, the plugin won't parse your code and you can get a significant performance increase.
-For your code to be javascript compliant, please declare all vars and use operators limited to what javascript supports.  
+If you set the string 'use javascript' as the first line of your expression, the plugin won't parse your code and you can get a significant performance increase.  
+For your code to be javascript compliant, please declare all vars and use operators limited to what javascript supports.   
 For example don't use an addition operator to sum two arrays.
