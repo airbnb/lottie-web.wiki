@@ -38,6 +38,8 @@ Many properties of the text animators are supported for exporting:
     
 
 ### Caveats
+- Text boxes can't contain more than one style (AE doesn't expose multi font text layers).  
+- Many paragraph and character settings are not supported yet.  
 - Some fonts have special combinations of chars that are spaced differently than default. These are not supported yet, they will be spaced as any other char and you might notice some differences.  
 - Some fonts can't be converted to glyphs on AE and will result on an error on the plugin. I've seen this behavior specially with fonts that simulate pixelled fonts.  
 - If you use Typekit fonts, make sure you load them on a single kit, and provide for each font the css Selector displayed on the kit editor.  
