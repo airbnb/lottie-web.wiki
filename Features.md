@@ -20,3 +20,6 @@ Go to each specific wiki page for more details.
 | text animators | yes | yes | yes |
 | expressions | partial | partial | partial |
 | 3d layers | no | no | yes |
+| blend modes | yes* | yes | yes |
+
+*Except IE and Edge
