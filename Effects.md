@@ -2,7 +2,7 @@
 
 * Drop Shadow
 * Fill
-* Pro Levels
+* Pro Levels or Levels (Individual Controls)
 * Tint
 * Tritone
 * Stroke (partially)
