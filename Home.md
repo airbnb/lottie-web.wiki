@@ -9,3 +9,4 @@ Go to these pages to get more information:
 [Effects](https://github.com/bodymovin/bodymovin/wiki/Effects)  
 [Shapes](https://github.com/bodymovin/bodymovin/wiki/Shapes)  
 [Text](https://github.com/bodymovin/bodymovin/wiki/Text)  
+[TextLayer.updateDocumentData](https://github.com/bodymovin/bodymovin/wiki/TextLayer.updateDocumentData)
