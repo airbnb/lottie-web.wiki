@@ -10,3 +10,5 @@ Go to these pages to get more information:
 [Shapes](https://github.com/bodymovin/bodymovin/wiki/Shapes)  
 [Text](https://github.com/bodymovin/bodymovin/wiki/Text)  
 [TextLayer.updateDocumentData](https://github.com/bodymovin/bodymovin/wiki/TextLayer.updateDocumentData)
+[TextLayer.canResizeFont](https://github.com/bodymovin/bodymovin/wiki/TextLayer.canResizeFont)
+[TextLayer.setMinimumFontSize](https://github.com/bodymovin/bodymovin/wiki/TextLayer.setMinimumFontSize)
