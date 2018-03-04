@@ -1,0 +1,29 @@
+## container (mandatory)
+The HTMLelement that will contain the animation. Make sure the element exists on the page when calling `loadAnimation`.
+
+## renderer (default is svg)
+Select which renderer to use for the animation. svg has the most features, but html can be more performant and supports 3d layers.  
+Refer here to the full supported features for each renderer.  
+[https://github.com/airbnb/lottie-web/wiki/Features](https://github.com/airbnb/lottie-web/wiki/Features)  
+
+## loop (default is true)
+- set it to true for infinite amount of loops, or pass a number for a specific amount of loops.
+
+## autoplay (default is true)
+- if set to true, animation will play as soon as it's loaded
+
+## path or animationData(mandatory at least one)
+- you can pass a `path` to an external json file or pass a json object via `animationData`
+
+## assetsPath
+- you can specify a different root path for external assets path instead of the images folder
+
+## rendererSettings
+refer [here](https://github.com/airbnb/lottie-web/wiki/Renderer-Settings)
+
+## name
+- you can pass a name to the animation instance to refer to it later through lottie commands.  
+This feature is not useful if you already have stored a direct reference to the animation instance returned by loadAnimation.
+
+## rendererSettings
+
