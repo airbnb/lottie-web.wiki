@@ -12,3 +12,5 @@ Go to these pages to get more information:
 [TextLayer.updateDocumentData](https://github.com/bodymovin/bodymovin/wiki/TextLayer.updateDocumentData)  
 [TextLayer.canResizeFont](https://github.com/bodymovin/bodymovin/wiki/TextLayer.canResizeFont)  
 [TextLayer.setMinimumFontSize](https://github.com/bodymovin/bodymovin/wiki/TextLayer.setMinimumFontSize)
+[lottie.loadAnimation](https://github.com/airbnb/lottie-web/wiki/loadAnimation-options)
+[rendererSettings](https://github.com/airbnb/lottie-web/wiki/Renderer-Settings)
