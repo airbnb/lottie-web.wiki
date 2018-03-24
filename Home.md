@@ -14,4 +14,4 @@ Go to these pages to get more information:
 [TextLayer.setMinimumFontSize](https://github.com/bodymovin/bodymovin/wiki/TextLayer.setMinimumFontSize)  
 [lottie.loadAnimation](https://github.com/airbnb/lottie-web/wiki/loadAnimation-options)  
 [rendererSettings](https://github.com/airbnb/lottie-web/wiki/Renderer-Settings)  
-[IDs and classes](https://github.com/airbnb/lottie-web/wiki/SVG-and-HTML-ids-and-classes-to-reference-via-css-or-select-via-Javascript)  
+[IDs and classes to HTML and SVG elements](https://github.com/airbnb/lottie-web/wiki/SVG-and-HTML-ids-and-classes-to-reference-via-css-or-select-via-Javascript)  
