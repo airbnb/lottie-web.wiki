@@ -3,6 +3,14 @@
 ## preserveAspectRatio
 for svg and canvas renderer it simulates the behavior of the preserveAspectRatio property on svgs.
 https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio
+```js
+var animation = bodymovin.loadAnimation({
+  ...
+  rendererSettings: {
+  	preserveAspectRatio: 'xMidYMid meet'
+  }
+})
+```
 
 ## progressiveLoad 
 if set to true, the svg renderer will add rendering elements to the svg markup progressively instead of all at the beginning.  
