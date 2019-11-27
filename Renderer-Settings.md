@@ -26,3 +26,22 @@ if set to false, canvas will not be erased between frames. Useful when the canva
 will add a class to the root element of the animation.  
 Useful for styling via CSS or referencing via Javascript.
 
+## id
+will add an id to the root element of the animation.  
+Useful for styling via CSS or referencing via Javascript.
+
+## hideOnTransparent
+if true will set display to hidden when element has opacity set to 0. Default is true.
+
+## viewBoxOnly (svg renderer)
+if true will not add width, height and transform properties to root element
+
+## viewBoxSize (svg renderer)
+if passed it will override the viewBox set by default on the animation
+
+## imagePreserveAspectRatio
+supports all presetAspectRatio values from image elements. Defaults to `xMidYMid slice`
+
+## focusable (svg renderer)
+sets the focusable attribute to svg elements
+
