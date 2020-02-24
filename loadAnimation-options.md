@@ -25,5 +25,6 @@ refer [here](https://github.com/airbnb/lottie-web/wiki/Renderer-Settings)
 - you can pass a name to the animation instance to refer to it later through lottie commands.  
 This feature is not useful if you already have stored a direct reference to the animation instance returned by loadAnimation.
 
-## rendererSettings
+## initialSegment
+- expects an array of length 2. First value is the initial frame, second value is the final frame. If this is set, the animation will start at this position in time instead of the exported value from AE.
 
