@@ -4,7 +4,7 @@
 for svg and canvas renderer it simulates the behavior of the preserveAspectRatio property on svgs.
 https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio
 ```js
-var animation = bodymovin.loadAnimation({
+var animation = lottie.loadAnimation({
   ...
   rendererSettings: {
   	preserveAspectRatio: 'xMidYMid meet'
@@ -45,3 +45,18 @@ supports all presetAspectRatio values from image elements. Defaults to `xMidYMid
 ## focusable (svg renderer)
 sets the focusable attribute to svg elements
 
+## filterSize (svg renderer)
+In order to render drop shadows, the filter size needs to be set to increase the render surface of the element. 
+You can set the x, y, width and height of filters manually.
+
+```js
+var animation = lottie.loadAnimation({
+  ...
+  filterSize: {
+    width: '200%',
+    height: '200%',
+    x: '-50%',
+    y: '-50%',
+  }
+})
+```
