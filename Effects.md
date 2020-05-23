@@ -6,3 +6,4 @@
 * Tint
 * Tritone
 * Stroke (partially)
+* Gaussian BLur
