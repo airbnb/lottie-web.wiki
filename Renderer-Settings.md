@@ -52,11 +52,13 @@ You can set the x, y, width and height of filters manually.
 ```js
 var animation = lottie.loadAnimation({
   ...
-  filterSize: {
-    width: '200%',
-    height: '200%',
-    x: '-50%',
-    y: '-50%',
+  rendererSettings: {
+    filterSize: {
+      width: '200%',
+      height: '200%',
+      x: '-50%',
+      y: '-50%',
+    }
   }
 })
 ```
