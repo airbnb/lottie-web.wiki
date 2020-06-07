@@ -3,6 +3,10 @@ The HTMLelement that will contain the animation. Make sure the element exists on
 
 ## renderer (default is svg)
 Select which renderer to use for the animation. svg has the most features, but html can be more performant and supports 3d layers.  
+values:  
+- `svg`  
+- `canvas`  
+- `html`  
 Refer here to the full supported features for each renderer.  
 [https://github.com/airbnb/lottie-web/wiki/Features](https://github.com/airbnb/lottie-web/wiki/Features)  
 
