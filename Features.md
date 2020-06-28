@@ -1,4 +1,6 @@
-This table is for the next release coming soon!  
+### Reports
+The Bodymovin extension now includes a Reports option that will generate a report with all features that are not supported by the extension.
+
 These are the features supported for each renderer.
 Go to each specific wiki page for more details. 
 
