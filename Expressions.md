@@ -2,17 +2,16 @@ Unfortunately, expressions are similar to javascript but not quite the same.
 So for converting and evaluating the code, I use Esprima and Escodegen.  
 A subset of expressions is supported.  
   
-
-
-### Return value in the last line of code.  
-The returning value must be on the last line. You can't return the value in the middle code.  
-To workaround this, you can create a var, set the value, and return it in the final line.  
+### Baking expressions
+If you need all expressions converted to keyframes because you are using one of the players that don't support expressions, under `Expression options` you can check the option `Convert expressions to keyframes` and all expressions will be exported as keyframes.  
+If you just need a single expression converted, on the expressions editor of After Effects, you can add a commented line `lottie:bake` and that expression will be exported as keyframes. 
+In both cases the original animation won't get modified.
 
 ### Expression controls
 All expression controls are supported. You should have no issues linking any of the supported properties to an expression control.  
 
 ### Native functions
-functions like linear, velocityAtTime and wiggle are not supported.  
+functions like wiggle are not supported.  
 Probably some will in the near future.  
 You can set your own function inside the code.  
 
