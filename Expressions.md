@@ -4,7 +4,8 @@ A subset of expressions is supported.
   
 ### Baking expressions
 If you need all expressions converted to keyframes because you are using one of the players that don't support expressions, under `Expression options` you can check the option `Convert expressions to keyframes` and all expressions will be exported as keyframes.  
-If you just need a single expression converted, on the expressions editor of After Effects, you can add a commented line `// lottie:bake` and that expression will be exported as keyframes. 
+If you just need a single expression converted, on the expressions editor of After Effects, you can add a commented line  
+`// lottie:bake` and that expression will be exported as keyframes. 
 In both cases the original animation won't get modified.
 
 ### Expression controls
