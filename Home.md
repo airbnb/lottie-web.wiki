@@ -1,7 +1,7 @@
 Go to these pages to get more information:  
 
 [Bodymovin Light Version](https://github.com/bodymovin/bodymovin/wiki/Bodymovin-Light)  
-[Audio](https://github.com/airbnb/lottie-web/wiki/Audio)
+[Audio](https://github.com/airbnb/lottie-web/wiki/Audio)  
 [Composition Settings](https://github.com/bodymovin/bodymovin/wiki/Composition-Settings)  
 [Blend Modes](https://github.com/bodymovin/bodymovin/wiki/Blend-Modes)  
 [3D](https://github.com/bodymovin/bodymovin/wiki/3D)  
