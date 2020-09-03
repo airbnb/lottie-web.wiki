@@ -9,9 +9,14 @@
 # Other supported properties
 - fills
 - strokes
-- trim path (only one is supported per shape and works only on simultaneous mode)  
+- trim path
+- pucker and bloat
+- round corners
+- repeater
+- trim path
+- gradient fill and stroke (you'll need to save the project before exporting if you update a value)
 
-**Note**: If you stack one fill over another, some small glitches might appear on the edges. So don't stack them unless you need it.
+**Note**: If you stack one fill over another, some small glitches might appear on the edges.
 
 # Illustrator layers
 It's better if you convert AI layers to shapes.  
