@@ -32,3 +32,5 @@ This feature is not useful if you already have stored a direct reference to the 
 ## initialSegment
 - expects an array of length 2. First value is the initial frame, second value is the final frame. If this is set, the animation will start at this position in time instead of the exported value from AE.
 
+## progressiveLoad
+- if set to true, elements will get added instantiated and added to the DOM only when the play cursor reaches that frame. It might not work correctly if track matte masks are not layer aligned with the masked elements.
