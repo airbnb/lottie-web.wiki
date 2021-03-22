@@ -28,6 +28,6 @@ position 1
 ## goToAndPlay
 `anim.goToAndPlay('position 1')` has two different behaviors:  
 - If the marker has no duration, it will simply change the player position to the time the marker indicates and play from there.
-- If the marker has a specified duration, it will act as if the `playSegments` is called, and set the new duration of the animation to the duration of the marker.  
+- If the marker has a specified duration, it will act as if the [playSegments](https://github.com/airbnb/lottie-web#playsegmentssegments-forceflag) is called, and set the new duration of the animation to the duration of the marker.  
 ## goToAndStop
 `anim.goToAndStop('position 1')` will set the playhead to the time position of the marker and pause the animation at that point.
