@@ -29,8 +29,8 @@ Since expressions can target each other, it can create an infinite loop, so in t
 Layers are executed from the top down
 
 ### Transforms
-Anchor Point
-Position
-Scale
-Rotation
-Opacity
+Anchor Point  
+Position  
+Scale  
+Rotation  
+Opacity  
