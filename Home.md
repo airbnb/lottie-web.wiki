@@ -18,3 +18,4 @@ Go to these pages to get more information:
 [IDs and classes to HTML and SVG elements](https://github.com/airbnb/lottie-web/wiki/SVG-and-HTML-ids-and-classes-to-reference-via-css-or-select-via-Javascript)  
 [Svg and stroke issue](https://github.com/airbnb/lottie-web/wiki/Stroke-and-Masks-issue-with-Svgs)  
 [Markers](https://github.com/airbnb/lottie-web/wiki/Markers)  
+[Replacing characters with compositions in AE](https://github.com/airbnb/lottie-web/wiki/Replacing-characters-with-compositions-in-AE)
