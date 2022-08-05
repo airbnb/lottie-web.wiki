@@ -1,7 +1,10 @@
 # Replace Characters with Comps
 
 ## Intro
-lottie-web now supports switching individual characters for compositions. This allows to define any character as a regular AE composition.  
+lottie-web now supports switching individual characters for compositions.  
+This allows to define any character as a regular AE composition.  
+One of the uses for this is to animate characters along a text layer.  
+Supporting the font color is a work in progress. For now this works as an emoji character where original font color is ignored.
 
 ## Setup
 1. create a folder named just like the font you're using. The format should be [font family]-[font style]. Without the square brackets.
