@@ -33,6 +33,10 @@ Useful for styling via CSS or referencing via Javascript.
 ## hideOnTransparent
 if true will set display to hidden when element has opacity set to 0. Default is true.
 
+## runExpressions
+
+If `false`, expressions are completely disabled.
+
 ## viewBoxOnly (svg renderer)
 if true will not add width, height and transform properties to root element
 
