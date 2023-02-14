@@ -64,3 +64,7 @@ brew cask install lottie
 - Select a Destination Folder.
 - Click Render
 - look for the exported json file (if you had images or AI layers on your animation, there will be an images folder with the exported files)
+
+### Composition Settings:
+Check this wiki page for an explanation for each setting.
+https://github.com/airbnb/lottie-web/wiki/Composition-Settings
