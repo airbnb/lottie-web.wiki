@@ -42,6 +42,8 @@ var anim = lottie.loadAnimation({
 });
 ```
 
+You can see more options available under [Renderer Settings](Renderer-Settings).
+
 ### Other loading options
 
 - if you want to use an existing canvas to draw, you can pass an extra object: 'rendererSettings' with the following configuration:
