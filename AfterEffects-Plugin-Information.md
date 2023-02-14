@@ -1,3 +1,5 @@
+## Installation
+
 ### Option 1 (Recommended):
 **Download it from from aescripts + aeplugins:**
 https://aescripts.com/bodymovin/
@@ -6,8 +8,6 @@ https://aescripts.com/bodymovin/
 **Or get it from the adobe store**
 https://exchange.adobe.com/creativecloud.details.12557.html
 CC 2014 and up.
-
-## Other installation options:
 
 ### Option 3:
 - download the ZIP from the repo.
@@ -48,10 +48,19 @@ brew tap danielbayley/adobe
 brew cask install lottie
 ```
 
-### After installing
+## After installing
 - **Windows:** Go to Edit > Preferences > Scripting & Expressions... > and check on "Allow Scripts to Write Files and Access Network"
 - **Mac:** Go to Adobe After Effects > Preferences > Scripting & Expressions... > and check on "Allow Scripts to Write Files and Access Network"
 
 **Old Versions**
 - **Windows:** Go to Edit > Preferences > General > and check on "Allow Scripts to Write Files and Access Network"
 - **Mac:** Go to Adobe After Effects > Preferences > General > and check on "Allow Scripts to Write Files and Access Network"
+
+## Exporting an animation
+
+- Open your AE project and select the bodymovin extension on Window > Extensions > bodymovin
+- A Panel will open with a Compositions tab listing all of your Project Compositions.
+- Select the composition you want to export.
+- Select a Destination Folder.
+- Click Render
+- look for the exported json file (if you had images or AI layers on your animation, there will be an images folder with the exported files)
