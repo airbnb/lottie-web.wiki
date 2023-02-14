@@ -22,5 +22,6 @@ Go to these pages to get more information:
   * [Markers](https://github.com/airbnb/lottie-web/wiki/Markers)  
   * [Replacing characters with compositions in AE](https://github.com/airbnb/lottie-web/wiki/Replacing-characters-with-compositions-in-AE)
 * bodymovin AfterEffects plugin
-  * [Composition Settings](https://github.com/bodymovin/bodymovin/wiki/Composition-Settings)  
   * [Installation](https://github.com/airbnb/lottie-web/wiki/AfterEffects-Plugin-Information)
+  * [Usage](https://github.com/airbnb/lottie-web/wiki/AfterEffects-Plugin-Information#exporting-an-animation)
+  * [Composition Settings](https://github.com/bodymovin/bodymovin/wiki/Composition-Settings)  
