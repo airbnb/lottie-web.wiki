@@ -2,6 +2,7 @@ Go to these pages to get more information:
 
 
 * Player
+  * [Usage](https://github.com/airbnb/lottie-web/wiki/Usage)
   * [Audio](https://github.com/airbnb/lottie-web/wiki/Audio)  
   * [TextLayer.updateDocumentData](https://github.com/bodymovin/bodymovin/wiki/TextLayer.updateDocumentData)  
   * [TextLayer.canResizeFont](https://github.com/bodymovin/bodymovin/wiki/TextLayer.canResizeFont)  
