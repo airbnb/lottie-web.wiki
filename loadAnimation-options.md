@@ -34,3 +34,9 @@ This feature is not useful if you already have stored a direct reference to the 
 
 ## progressiveLoad
 - if set to true, elements will get added instantiated and added to the DOM only when the play cursor reaches that frame. It might not work correctly if track matte masks are not layer aligned with the masked elements.
+
+## title (only for the svg renderer)
+- a string that will be used by the renderer to create a "title" element and label it for assistive technologies.
+
+## description (only for the svg renderer)
+- a string that will be used by the renderer to create a "description" element and label it for assistive technologies.
